@@ -1,0 +1,170 @@
+<svg width="1376" height="768" viewBox="0 0 1376 768" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Company Expense Tracker 4-panel storyboard">
+  <defs>
+    <style>
+      .num { font: 800 32px 'Manrope', 'Inter', system-ui, sans-serif; fill: #14211d; letter-spacing: -0.04em; }
+      .lbl { font: 700 16px 'DM Mono', ui-monospace, monospace; fill: #14211d; }
+      .lbl-sm { font: 600 13px 'DM Mono', ui-monospace, monospace; fill: #14211d; }
+      .lbl-light { font: 700 14px 'DM Mono', ui-monospace, monospace; fill: #d8f36a; }
+      .ink { stroke: #14211d; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-thin { stroke: #14211d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="1376" height="768" fill="#f4f0e8"/>
+
+  <!-- Column dividers -->
+  <line x1="344" y1="36" x2="344" y2="732" stroke="#14211d" stroke-width="1.6"/>
+  <line x1="688" y1="36" x2="688" y2="732" stroke="#14211d" stroke-width="1.6"/>
+  <line x1="1032" y1="36" x2="1032" y2="732" stroke="#14211d" stroke-width="1.6"/>
+
+  <!-- PANEL 01: Challenge -->
+  <text x="36" y="76" class="num">01</text>
+
+  <g transform="translate(46, 134)">
+    <!-- Scattered receipts & spreadsheets -->
+    <g transform="rotate(-7 70 110)">
+      <rect x="18" y="18" width="138" height="170" rx="4" fill="#fbf9f4" class="ink"/>
+      <text x="38" y="52" class="lbl">RECEIPT</text>
+      <line x1="38" y1="74" x2="132" y2="74" class="ink-thin"/>
+      <line x1="38" y1="98" x2="118" y2="98" class="ink-thin"/>
+      <line x1="38" y1="122" x2="126" y2="122" class="ink-thin"/>
+      <rect x="38" y="144" width="84" height="24" fill="#ef795e" class="ink-thin"/>
+      <text x="50" y="161" class="lbl-sm">$245.00</text>
+    </g>
+
+    <g transform="rotate(6 178 160)">
+      <rect x="106" y="96" width="146" height="148" rx="6" fill="#b9d6b0" class="ink"/>
+      <text x="122" y="128" class="lbl-sm">SHEET_FINAL</text>
+      <line x1="122" y1="146" x2="232" y2="146" class="ink-thin"/>
+      <line x1="122" y1="170" x2="232" y2="170" class="ink-thin"/>
+      <line x1="122" y1="194" x2="232" y2="194" class="ink-thin"/>
+      <line x1="176" y1="146" x2="176" y2="226" class="ink-thin"/>
+    </g>
+
+    <!-- Employee card -->
+    <rect x="16" y="300" width="224" height="120" rx="8" fill="#fbf9f4" class="ink"/>
+    <circle cx="58" cy="348" r="20" fill="#d8f36a" class="ink"/>
+    <line x1="94" y1="336" x2="212" y2="336" class="ink"/>
+    <line x1="94" y1="358" x2="184" y2="358" stroke="#66716b" stroke-width="3" stroke-linecap="round"/>
+    <text x="34" y="400" fill="#ef795e" font-family="DM Mono, monospace" font-size="13" font-weight="700">MANUAL SYNC DELAYED</text>
+
+    <!-- Warning pill -->
+    <rect x="44" y="458" width="168" height="48" rx="24" fill="#ef795e" class="ink"/>
+    <text x="128" y="487" text-anchor="middle" class="lbl-sm">FRICTION + ERRORS</text>
+  </g>
+
+  <!-- PANEL 02: Conversational Command -->
+  <text x="380" y="76" class="num">02</text>
+
+  <g transform="translate(384, 146)">
+    <rect x="0" y="0" width="264" height="500" rx="14" fill="#fbf9f4" class="ink"/>
+    <rect x="0" y="0" width="264" height="44" rx="14" fill="#14211d"/>
+    <rect x="0" y="28" width="264" height="16" fill="#14211d"/>
+    <text x="132" y="27" text-anchor="middle" class="lbl-light">AI ASSISTANT CLIENT</text>
+
+    <!-- Chat command 1 -->
+    <rect x="24" y="74" width="216" height="114" rx="10" fill="#b9d6b0" class="ink"/>
+    <text x="40" y="104" class="lbl-sm">"Log $180 travel</text>
+    <text x="40" y="128" class="lbl-sm">expense for Maya</text>
+    <text x="40" y="152" class="lbl-sm">under R&amp;D team."</text>
+
+    <!-- Chat command 2 -->
+    <rect x="24" y="214" width="216" height="92" rx="10" fill="#f4f0e8" class="ink"/>
+    <text x="40" y="244" class="lbl-sm">"Summarize Q3</text>
+    <text x="40" y="268" class="lbl-sm">team spending."</text>
+
+    <!-- MCP plug connector -->
+    <line x1="132" y1="316" x2="132" y2="360" class="ink"/>
+    <polyline points="122,350 132,362 142,350" fill="none" class="ink"/>
+
+    <rect x="42" y="374" width="180" height="84" rx="10" fill="#d8f36a" class="ink"/>
+    <circle cx="76" cy="416" r="14" fill="#14211d"/>
+    <line x1="70" y1="416" x2="82" y2="416" stroke="#d8f36a" stroke-width="2.5"/>
+    <line x1="76" y1="410" x2="76" y2="422" stroke="#d8f36a" stroke-width="2.5"/>
+    <text x="148" y="412" text-anchor="middle" class="lbl-sm">MCP PROTOCOL</text>
+    <text x="148" y="432" text-anchor="middle" class="lbl-sm">TOOL CALL</text>
+  </g>
+
+  <!-- PANEL 03: FastMCP Tools + SQLite -->
+  <text x="724" y="76" class="num">03</text>
+
+  <g transform="translate(724, 128)">
+    <!-- FastMCP Hub -->
+    <rect x="34" y="0" width="204" height="76" rx="10" fill="#14211d"/>
+    <text x="136" y="34" text-anchor="middle" class="lbl-light">FastMCP SERVER</text>
+    <text x="136" y="56" text-anchor="middle" fill="#fbf9f4" font-family="DM Mono, monospace" font-size="12">PYTHON 3.11</text>
+
+    <!-- Branches -->
+    <line x1="136" y1="76" x2="136" y2="112" class="ink"/>
+    <line x1="46" y1="112" x2="226" y2="112" class="ink"/>
+    <line x1="46" y1="112" x2="46" y2="136" class="ink"/>
+    <line x1="136" y1="112" x2="136" y2="136" class="ink"/>
+    <line x1="226" y1="112" x2="226" y2="136" class="ink"/>
+
+    <!-- 3 Tool Cards -->
+    <rect x="4" y="136" width="84" height="120" rx="8" fill="#b9d6b0" class="ink"/>
+    <text x="46" y="182" text-anchor="middle" class="lbl-sm">ADD</text>
+    <text x="46" y="204" text-anchor="middle" class="lbl-sm">EXPENSE</text>
+    <circle cx="46" cy="232" r="10" fill="#fbf9f4" class="ink-thin"/>
+
+    <rect x="94" y="136" width="84" height="120" rx="8" fill="#d8f36a" class="ink"/>
+    <text x="136" y="182" text-anchor="middle" class="lbl-sm">MANAGE</text>
+    <text x="136" y="204" text-anchor="middle" class="lbl-sm">STAFF</text>
+    <circle cx="136" cy="232" r="10" fill="#fbf9f4" class="ink-thin"/>
+
+    <rect x="184" y="136" width="84" height="120" rx="8" fill="#f3cd72" class="ink"/>
+    <text x="226" y="182" text-anchor="middle" class="lbl-sm">QUERY</text>
+    <text x="226" y="204" text-anchor="middle" class="lbl-sm">LEDGER</text>
+    <circle cx="226" cy="232" r="10" fill="#fbf9f4" class="ink-thin"/>
+
+    <!-- Converge to SQLite -->
+    <line x1="46" y1="256" x2="46" y2="294" class="ink"/>
+    <line x1="136" y1="256" x2="136" y2="318" class="ink"/>
+    <line x1="226" y1="256" x2="226" y2="294" class="ink"/>
+    <line x1="46" y1="294" x2="226" y2="294" class="ink"/>
+
+    <ellipse cx="136" cy="342" rx="84" ry="20" fill="#b9d6b0" class="ink"/>
+    <path d="M52 342 V442 C52 454 90 462 136 462 C182 462 220 454 220 442 V342" fill="#fbf9f4" class="ink"/>
+    <ellipse cx="136" cy="342" rx="84" ry="20" fill="#b9d6b0" class="ink"/>
+    <text x="136" y="408" text-anchor="middle" class="lbl">SQLite STORE</text>
+
+    <!-- Gemini Analytics tag -->
+    <rect x="34" y="486" width="204" height="44" rx="8" fill="#14211d"/>
+    <text x="136" y="513" text-anchor="middle" class="lbl-light">+ GEMINI 2.5 ANALYTICS</text>
+  </g>
+
+  <!-- PANEL 04: Analytics Output -->
+  <text x="1068" y="76" class="num">04</text>
+
+  <g transform="translate(1072, 134)">
+    <rect x="0" y="0" width="264" height="516" rx="12" fill="#fbf9f4" class="ink"/>
+    <rect x="0" y="0" width="264" height="44" rx="12" fill="#14211d"/>
+    <rect x="0" y="28" width="264" height="16" fill="#14211d"/>
+    <text x="20" y="28" class="lbl-light">EXPENSE ANALYTICS</text>
+
+    <!-- Spend breakdown bars -->
+    <rect x="20" y="64" width="224" height="168" rx="8" fill="#f4f0e8" class="ink-thin"/>
+    <rect x="42" y="138" width="32" height="72" fill="#b9d6b0" class="ink-thin"/>
+    <rect x="92" y="96" width="32" height="114" fill="#d8f36a" class="ink-thin"/>
+    <rect x="142" y="118" width="32" height="92" fill="#ef795e" class="ink-thin"/>
+    <rect x="192" y="152" width="32" height="58" fill="#bedcf2" class="ink-thin"/>
+    <line x1="34" y1="210" x2="232" y2="210" class="ink"/>
+
+    <!-- Ledger rows -->
+    <rect x="20" y="254" width="224" height="40" rx="6" fill="#b9d6b0" class="ink-thin"/>
+    <text x="34" y="279" class="lbl-sm">Travel · Maya</text>
+    <text x="192" y="279" class="lbl-sm">$180</text>
+
+    <rect x="20" y="306" width="224" height="40" rx="6" fill="#fbf9f4" class="ink-thin"/>
+    <text x="34" y="331" class="lbl-sm">Cloud · Infra</text>
+    <text x="192" y="331" class="lbl-sm">$620</text>
+
+    <!-- Gemini Insight Box -->
+    <rect x="20" y="368" width="224" height="124" rx="8" fill="#d8f36a" class="ink"/>
+    <text x="36" y="396" class="lbl-sm">GEMINI INSIGHT</text>
+    <line x1="36" y1="416" x2="220" y2="416" class="ink-thin"/>
+    <line x1="36" y1="438" x2="206" y2="438" class="ink-thin"/>
+    <line x1="36" y1="460" x2="180" y2="460" class="ink-thin"/>
+  </g>
+</svg>

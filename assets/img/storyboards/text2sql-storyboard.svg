@@ -1,0 +1,195 @@
+<svg width="1376" height="768" viewBox="0 0 1376 768" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Text-to-SQL Assistant 4-panel storyboard">
+  <defs>
+    <style>
+      .num { font: 800 32px 'Manrope', 'Inter', system-ui, sans-serif; fill: #14211d; letter-spacing: -0.04em; }
+      .lbl { font: 700 16px 'DM Mono', ui-monospace, monospace; fill: #14211d; letter-spacing: 0.02em; }
+      .lbl-sm { font: 600 13px 'DM Mono', ui-monospace, monospace; fill: #14211d; }
+      .lbl-light { font: 700 14px 'DM Mono', ui-monospace, monospace; fill: #d8f36a; }
+      .ink { stroke: #14211d; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-thin { stroke: #14211d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="1376" height="768" fill="#f4f0e8"/>
+
+  <!-- Column dividers -->
+  <line x1="344" y1="36" x2="344" y2="732" stroke="#14211d" stroke-width="1.6"/>
+  <line x1="688" y1="36" x2="688" y2="732" stroke="#14211d" stroke-width="1.6"/>
+  <line x1="1032" y1="36" x2="1032" y2="732" stroke="#14211d" stroke-width="1.6"/>
+
+  <!-- PANEL 01: Challenge -->
+  <text x="36" y="76" class="num">01</text>
+
+  <!-- Tangled tables & SQL barriers -->
+  <g transform="translate(48, 130)">
+    <rect x="0" y="18" width="118" height="106" rx="6" fill="#fbf9f4" class="ink"/>
+    <rect x="0" y="18" width="118" height="26" rx="6" fill="#f3cd72" class="ink"/>
+    <line x1="38" y1="44" x2="38" y2="124" class="ink-thin"/>
+    <line x1="78" y1="44" x2="78" y2="124" class="ink-thin"/>
+    <line x1="0" y1="70" x2="118" y2="70" class="ink-thin"/>
+    <line x1="0" y1="96" x2="118" y2="96" class="ink-thin"/>
+    <text x="14" y="36" class="lbl-sm">orders_tbl</text>
+
+    <rect x="134" y="0" width="118" height="106" rx="6" fill="#fbf9f4" class="ink"/>
+    <rect x="134" y="0" width="118" height="26" rx="6" fill="#ef795e" class="ink"/>
+    <line x1="174" y1="26" x2="174" y2="106" class="ink-thin"/>
+    <line x1="214" y1="26" x2="214" y2="106" class="ink-thin"/>
+    <line x1="134" y1="54" x2="252" y2="54" class="ink-thin"/>
+    <line x1="134" y1="80" x2="252" y2="80" class="ink-thin"/>
+    <text x="146" y="18" class="lbl-sm">users_ref</text>
+
+    <!-- Tangled join line -->
+    <path d="M58 124 C58 176, 194 166, 194 106" stroke="#ef795e" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+
+    <!-- Puzzled SQL code card -->
+    <rect x="28" y="190" width="204" height="106" rx="8" fill="#14211d"/>
+    <text x="46" y="220" class="lbl-light">SELECT u.id, SUM(...)</text>
+    <text x="46" y="246" class="lbl-light">JOIN orders ON ???</text>
+    <text x="46" y="272" fill="#ef795e" font-family="DM Mono, monospace" font-size="14" font-weight="700">ERROR: syntax / join</text>
+
+    <!-- Question badges -->
+    <circle cx="212" cy="378" r="38" fill="#f3cd72" class="ink"/>
+    <text x="212" y="391" text-anchor="middle" font-family="Manrope, sans-serif" font-size="38" font-weight="800" fill="#14211d">?</text>
+
+    <!-- Person silhouette -->
+    <circle cx="98" cy="392" r="28" fill="#fbf9f4" class="ink"/>
+    <path d="M52 486 C52 444, 144 444, 144 486" fill="#d8f36a" class="ink"/>
+    <rect x="44" y="486" width="108" height="72" rx="6" fill="#fbf9f4" class="ink"/>
+    <line x1="64" y1="514" x2="132" y2="514" class="ink-thin"/>
+    <line x1="64" y1="534" x2="112" y2="534" class="ink-thin"/>
+  </g>
+
+  <!-- PANEL 02: Natural Language Prompt -->
+  <text x="380" y="76" class="num">02</text>
+
+  <g transform="translate(384, 144)">
+    <!-- Chainlit style chat window -->
+    <rect x="0" y="0" width="264" height="510" rx="14" fill="#fbf9f4" class="ink"/>
+    <rect x="0" y="0" width="264" height="44" rx="14" fill="#14211d"/>
+    <rect x="0" y="28" width="264" height="16" fill="#14211d"/>
+    <circle cx="24" cy="22" r="5" fill="#ef795e"/>
+    <circle cx="42" cy="22" r="5" fill="#f3cd72"/>
+    <circle cx="60" cy="22" r="5" fill="#d8f36a"/>
+    <text x="150" y="27" text-anchor="middle" class="lbl-light">CHAINLIT UI</text>
+
+    <!-- User avatar + prompt -->
+    <circle cx="38" cy="108" r="20" fill="#f3cd72" class="ink"/>
+    <circle cx="38" cy="102" r="6" fill="#14211d"/>
+    <path d="M26 120 C26 111, 50 111, 50 120" fill="#14211d"/>
+
+    <rect x="70" y="78" width="174" height="128" rx="10" fill="#f3cd72" class="ink"/>
+    <text x="86" y="108" class="lbl-sm">"Show top 5</text>
+    <text x="86" y="132" class="lbl-sm">customers by</text>
+    <text x="86" y="156" class="lbl-sm">revenue this</text>
+    <text x="86" y="180" class="lbl-sm">quarter."</text>
+
+    <!-- Intent chip -->
+    <rect x="24" y="240" width="216" height="48" rx="8" fill="#d8f36a" class="ink"/>
+    <text x="132" y="269" text-anchor="middle" class="lbl-sm">PLAIN ENGLISH PROMPT</text>
+
+    <!-- Arrow down -->
+    <line x1="132" y1="298" x2="132" y2="346" class="ink"/>
+    <polyline points="122,336 132,348 142,336" fill="none" class="ink"/>
+
+    <!-- Input bar -->
+    <rect x="20" y="362" width="224" height="114" rx="10" fill="#f4f0e8" class="ink"/>
+    <line x1="38" y1="394" x2="210" y2="394" class="ink"/>
+    <line x1="38" y1="420" x2="178" y2="420" stroke="#66716b" stroke-width="3" stroke-linecap="round"/>
+    <rect x="174" y="434" width="54" height="28" rx="6" fill="#14211d"/>
+    <text x="201" y="453" text-anchor="middle" class="lbl-light">ASK</text>
+  </g>
+
+  <!-- PANEL 03: Schema Inspection & Validation -->
+  <text x="724" y="76" class="num">03</text>
+
+  <g transform="translate(728, 128)">
+    <!-- Relational Schema block -->
+    <rect x="16" y="0" width="232" height="122" rx="8" fill="#fbf9f4" class="ink"/>
+    <rect x="16" y="0" width="232" height="30" rx="8" fill="#f3cd72" class="ink"/>
+    <text x="32" y="20" class="lbl-sm">SCHEMA DETECTED</text>
+    <rect x="30" y="44" width="90" height="62" rx="4" fill="#f4f0e8" class="ink-thin"/>
+    <text x="40" y="64" class="lbl-sm">customers</text>
+    <line x1="38" y1="76" x2="108" y2="76" class="ink-thin"/>
+    <line x1="38" y1="90" x2="96" y2="90" class="ink-thin"/>
+
+    <rect x="144" y="44" width="90" height="62" rx="4" fill="#f4f0e8" class="ink-thin"/>
+    <text x="154" y="64" class="lbl-sm">invoices</text>
+    <line x1="152" y1="76" x2="222" y2="76" class="ink-thin"/>
+    <line x1="152" y1="90" x2="208" y2="90" class="ink-thin"/>
+    <line x1="120" y1="76" x2="144" y2="76" stroke="#ef795e" stroke-width="2.5"/>
+
+    <!-- Arrow down -->
+    <line x1="132" y1="132" x2="132" y2="170" class="ink"/>
+    <polyline points="122,160 132,172 142,160" fill="none" class="ink"/>
+
+    <!-- Gemini 2.5 Flash node -->
+    <rect x="28" y="182" width="208" height="84" rx="10" fill="#14211d"/>
+    <polygon points="58,206 63,219 76,224 63,229 58,242 53,229 40,224 53,219" fill="#d8f36a"/>
+    <text x="148" y="218" text-anchor="middle" class="lbl-light">GEMINI 2.5 FLASH</text>
+    <text x="148" y="242" text-anchor="middle" fill="#fbf9f4" font-family="DM Mono, monospace" font-size="12">NL -> SQL SYNTHESIS</text>
+
+    <!-- Arrow down -->
+    <line x1="132" y1="276" x2="132" y2="314" class="ink"/>
+    <polyline points="122,304 132,316 142,304" fill="none" class="ink"/>
+
+    <!-- Generated SQL + Shield Validation -->
+    <rect x="16" y="326" width="232" height="106" rx="8" fill="#fbf9f4" class="ink"/>
+    <text x="30" y="354" class="lbl-sm">SELECT name, SUM(amt)</text>
+    <text x="30" y="378" class="lbl-sm">FROM customers JOIN ...</text>
+    <text x="30" y="402" class="lbl-sm">ORDER BY total DESC</text>
+
+    <!-- Validation Shield Badge -->
+    <rect x="34" y="454" width="196" height="62" rx="10" fill="#d8f36a" class="ink"/>
+    <circle cx="68" cy="485" r="16" fill="#14211d"/>
+    <polyline points="60,485 66,491 77,479" fill="none" stroke="#d8f36a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="150" y="490" text-anchor="middle" class="lbl-sm">SQL VALIDATED</text>
+  </g>
+
+  <!-- PANEL 04: Real-Time Data Table -->
+  <text x="1068" y="76" class="num">04</text>
+
+  <g transform="translate(1072, 130)">
+    <!-- SQLite Cylinder -->
+    <ellipse cx="132" cy="24" rx="82" ry="20" fill="#f3cd72" class="ink"/>
+    <path d="M50 24 V92 C50 103 87 112 132 112 C177 112 214 103 214 92 V24" fill="#fbf9f4" class="ink"/>
+    <ellipse cx="132" cy="24" rx="82" ry="20" fill="#f3cd72" class="ink"/>
+    <path d="M50 58 C50 69 87 78 132 78 C177 78 214 69 214 58" fill="none" class="ink-thin"/>
+    <text x="132" y="102" text-anchor="middle" class="lbl">SQLite DB</text>
+
+    <!-- Arrow down -->
+    <line x1="132" y1="122" x2="132" y2="162" class="ink"/>
+    <polyline points="122,152 132,164 142,152" fill="none" class="ink"/>
+
+    <!-- Live Result Card -->
+    <rect x="0" y="174" width="264" height="378" rx="12" fill="#fbf9f4" class="ink"/>
+    <rect x="0" y="174" width="264" height="44" rx="12" fill="#14211d"/>
+    <rect x="0" y="202" width="264" height="16" fill="#14211d"/>
+    <text x="20" y="202" class="lbl-light">LIVE QUERY RESULTS</text>
+
+    <!-- Table rows -->
+    <rect x="18" y="236" width="228" height="28" fill="#d8f36a" class="ink-thin"/>
+    <text x="28" y="255" class="lbl-sm">CUSTOMER</text>
+    <text x="174" y="255" class="lbl-sm">REVENUE</text>
+
+    <line x1="18" y1="296" x2="246" y2="296" class="ink-thin"/>
+    <text x="28" y="286" class="lbl-sm">Acme Corp</text>
+    <text x="182" y="286" class="lbl-sm">$48.2K</text>
+
+    <line x1="18" y1="328" x2="246" y2="328" class="ink-thin"/>
+    <text x="28" y="318" class="lbl-sm">Northstar</text>
+    <text x="182" y="318" class="lbl-sm">$39.7K</text>
+
+    <line x1="18" y1="360" x2="246" y2="360" class="ink-thin"/>
+    <text x="28" y="350" class="lbl-sm">Vanguard</text>
+    <text x="182" y="350" class="lbl-sm">$31.4K</text>
+
+    <!-- Mini bar chart -->
+    <rect x="18" y="382" width="228" height="148" rx="8" fill="#f4f0e8" class="ink-thin"/>
+    <rect x="42" y="420" width="32" height="90" fill="#ef795e" class="ink-thin"/>
+    <rect x="92" y="442" width="32" height="68" fill="#f3cd72" class="ink-thin"/>
+    <rect x="142" y="458" width="32" height="52" fill="#d8f36a" class="ink-thin"/>
+    <rect x="192" y="474" width="32" height="36" fill="#bedcf2" class="ink-thin"/>
+    <line x1="32" y1="510" x2="234" y2="510" class="ink"/>
+  </g>
+</svg>
