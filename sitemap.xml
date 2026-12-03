@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://surya-kf.github.io/Portfolio/</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://surya-kf.github.io/Portfolio/assets/img/Surya.jpg</image:loc>
+      <image:title>KF Surya (Surya KF) — Associate AI Engineer &amp; Generative AI Developer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://surya-kf.github.io/Portfolio/assets/img/SURYA2.jpeg</image:loc>
+      <image:title>KF Surya (Surya KF) Portrait</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://surya-kf.github.io/Portfolio/assets/img/storyboards/truthlens-storyboard.png</image:loc>
+      <image:title>TruthLens AI Misinformation Detector Storyboard by KF Surya (Surya KF)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://surya-kf.github.io/Portfolio/assets/img/storyboards/multimodal-rag-storyboard.png</image:loc>
+      <image:title>Multimodal RAG Chatbot Storyboard by KF Surya (Surya KF)</image:title>
+    </image:image>
   </url>
 </urlset>
+
