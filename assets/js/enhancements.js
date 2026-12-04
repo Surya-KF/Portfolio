@@ -43,11 +43,6 @@
   // 2. Touch/click support for Hero portrait switch
   const heroFrame = document.querySelector(".hero__image-frame");
   if (heroFrame) {
-    const hint = document.createElement("span");
-    hint.className = "hero__swap-hint";
-    hint.textContent = "Hover or tap to flip";
-    heroFrame.appendChild(hint);
-
     heroFrame.addEventListener("click", () => {
       if (!heroFrame.classList.contains("hero__image-frame--switchable")) return;
       heroFrame.classList.toggle("is-flipped");
@@ -75,22 +70,6 @@
   ];
 
   if (projectsSection && projectGrid && projectCards.length) {
-    const introCopy = projectsSection.querySelector(".section-intro > p");
-    if (introCopy) {
-      const ctaWrap = document.createElement("div");
-      ctaWrap.className = "projects__intro-actions";
-      const storyLauncher = document.createElement("button");
-      storyLauncher.type = "button";
-      storyLauncher.className = "projects__story-cta";
-      storyLauncher.innerHTML = '<i class="ri-slideshow-line"></i> Explore interactive storyboards';
-      storyLauncher.addEventListener("click", () => {
-        const firstTrigger = projectCards[0]?.querySelector(".storyboard-trigger");
-        if (firstTrigger) firstTrigger.click();
-      });
-      ctaWrap.appendChild(storyLauncher);
-      introCopy.insertAdjacentElement("afterend", ctaWrap);
-    }
-
     const filterBar = document.createElement("div");
     filterBar.className = "project-filters";
     filterBar.setAttribute("role", "group");
